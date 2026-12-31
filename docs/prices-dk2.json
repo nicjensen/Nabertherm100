@@ -1,108 +1,10 @@
 {
-  "generated_at": "2026-12-30T13:12:24+01:00",
+  "generated_at": "2026-12-31T13:12:23+01:00",
   "area": "DK2",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "price_dataset": "DayAheadPrices",
   "nettarif_selskab": "Radius",
   "spot_hours_today": [
-    {
-      "hour": "00:00",
-      "price": 0.271409
-    },
-    {
-      "hour": "01:00",
-      "price": 0.235077
-    },
-    {
-      "hour": "02:00",
-      "price": 0.243917
-    },
-    {
-      "hour": "03:00",
-      "price": 0.244347
-    },
-    {
-      "hour": "04:00",
-      "price": 0.267596
-    },
-    {
-      "hour": "05:00",
-      "price": 0.294789
-    },
-    {
-      "hour": "06:00",
-      "price": 0.335682
-    },
-    {
-      "hour": "07:00",
-      "price": 0.438773
-    },
-    {
-      "hour": "08:00",
-      "price": 0.559844
-    },
-    {
-      "hour": "09:00",
-      "price": 0.692147
-    },
-    {
-      "hour": "10:00",
-      "price": 0.704706
-    },
-    {
-      "hour": "11:00",
-      "price": 0.677756
-    },
-    {
-      "hour": "12:00",
-      "price": 0.702781
-    },
-    {
-      "hour": "13:00",
-      "price": 0.753766
-    },
-    {
-      "hour": "14:00",
-      "price": 0.896741
-    },
-    {
-      "hour": "15:00",
-      "price": 0.963986
-    },
-    {
-      "hour": "16:00",
-      "price": 1.057938
-    },
-    {
-      "hour": "17:00",
-      "price": 1.149797
-    },
-    {
-      "hour": "18:00",
-      "price": 1.165571
-    },
-    {
-      "hour": "19:00",
-      "price": 1.114773
-    },
-    {
-      "hour": "20:00",
-      "price": 1.026054
-    },
-    {
-      "hour": "21:00",
-      "price": 0.929728
-    },
-    {
-      "hour": "22:00",
-      "price": 0.909861
-    },
-    {
-      "hour": "23:00",
-      "price": 0.750178
-    }
-  ],
-  "spot_hours_tomorrow": [
     {
       "hour": "00:00",
       "price": 0.775895
@@ -200,105 +102,8 @@
       "price": 0.319815
     }
   ],
+  "spot_hours_tomorrow": [],
   "all_in_hours_today": [
-    {
-      "hour": "00:00",
-      "price": 0.62598
-    },
-    {
-      "hour": "01:00",
-      "price": 0.580565
-    },
-    {
-      "hour": "02:00",
-      "price": 0.591615
-    },
-    {
-      "hour": "03:00",
-      "price": 0.592153
-    },
-    {
-      "hour": "04:00",
-      "price": 0.621214
-    },
-    {
-      "hour": "05:00",
-      "price": 0.655205
-    },
-    {
-      "hour": "06:00",
-      "price": 0.971757
-    },
-    {
-      "hour": "07:00",
-      "price": 1.100621
-    },
-    {
-      "hour": "08:00",
-      "price": 1.25196
-    },
-    {
-      "hour": "09:00",
-      "price": 1.417339
-    },
-    {
-      "hour": "10:00",
-      "price": 1.433037
-    },
-    {
-      "hour": "11:00",
-      "price": 1.39935
-    },
-    {
-      "hour": "12:00",
-      "price": 1.430631
-    },
-    {
-      "hour": "13:00",
-      "price": 1.494363
-    },
-    {
-      "hour": "14:00",
-      "price": 1.673081
-    },
-    {
-      "hour": "15:00",
-      "price": 1.757138
-    },
-    {
-      "hour": "16:00",
-      "price": 1.874578
-    },
-    {
-      "hour": "17:00",
-      "price": 2.785712
-    },
-    {
-      "hour": "18:00",
-      "price": 2.80543
-    },
-    {
-      "hour": "19:00",
-      "price": 2.741932
-    },
-    {
-      "hour": "20:00",
-      "price": 2.631034
-    },
-    {
-      "hour": "21:00",
-      "price": 1.714315
-    },
-    {
-      "hour": "22:00",
-      "price": 1.689481
-    },
-    {
-      "hour": "23:00",
-      "price": 1.489877
-    }
-  ],
-  "all_in_hours_tomorrow": [
     {
       "hour": "00:00",
       "price": 1.256588
@@ -396,82 +201,59 @@
       "price": 0.951924
     }
   ],
+  "all_in_hours_tomorrow": [],
   "rows": [
     {
       "hour": "00:00",
       "b_today": {
-        "value": 31,
-        "mark": "best"
-      },
-      "g_today": {
-        "value": 18,
-        "mark": "best"
-      },
-      "b_tom": {
         "value": 38,
         "mark": "best"
       },
-      "g_tom": {
+      "g_today": {
         "value": 30,
         "mark": "best"
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "01:00",
       "b_today": {
-        "value": 33,
-        "mark": "second"
-      },
-      "g_today": {
-        "value": 20,
-        "mark": "second"
-      },
-      "b_tom": {
         "value": 39,
         "mark": "second"
       },
-      "g_tom": {
+      "g_today": {
         "value": 31,
         "mark": "second"
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "02:00",
       "b_today": {
-        "value": 36,
-        "mark": null
-      },
-      "g_today": {
-        "value": 24,
-        "mark": null
-      },
-      "b_tom": {
         "value": 40,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 34,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "03:00",
       "b_today": {
-        "value": 38,
-        "mark": null
-      },
-      "g_today": {
-        "value": 28,
-        "mark": null
-      },
-      "b_tom": {
         "value": 40,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 37,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "04:00",
@@ -480,325 +262,205 @@
         "mark": null
       },
       "g_today": {
-        "value": 32,
-        "mark": null
-      },
-      "b_tom": {
-        "value": 41,
-        "mark": null
-      },
-      "g_tom": {
         "value": 40,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "05:00",
       "b_today": {
-        "value": 45,
-        "mark": null
-      },
-      "g_today": {
-        "value": 36,
-        "mark": null
-      },
-      "b_tom": {
         "value": 43,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 41,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "06:00",
       "b_today": {
-        "value": 51,
-        "mark": null
-      },
-      "g_today": {
-        "value": 39,
-        "mark": null
-      },
-      "b_tom": {
         "value": 46,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 42,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "07:00",
       "b_today": {
-        "value": 56,
-        "mark": null
-      },
-      "g_today": {
-        "value": 40,
-        "mark": null
-      },
-      "b_tom": {
         "value": 49,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 42,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "08:00",
       "b_today": {
-        "value": 60,
+        "value": 51,
         "mark": null
       },
       "g_today": {
         "value": 41,
         "mark": null
       },
-      "b_tom": {
-        "value": 51,
-        "mark": null
-      },
-      "g_tom": {
-        "value": 41,
-        "mark": null
-      }
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "09:00",
       "b_today": {
-        "value": 62,
-        "mark": null
-      },
-      "g_today": {
-        "value": 43,
-        "mark": null
-      },
-      "b_tom": {
         "value": 52,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 41,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "10:00",
       "b_today": {
-        "value": 62,
-        "mark": null
-      },
-      "g_today": {
-        "value": 46,
-        "mark": null
-      },
-      "b_tom": {
         "value": 50,
         "mark": null
       },
-      "g_tom": {
+      "g_today": {
         "value": 41,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "11:00",
       "b_today": {
-        "value": 61,
+        "value": 48,
         "mark": null
       },
       "g_today": {
-        "value": 48,
-        "mark": null
-      },
-      "b_tom": {
-        "value": 48,
-        "mark": null
-      },
-      "g_tom": {
         "value": 41,
         "mark": null
-      }
+      },
+      "b_tom": null,
+      "g_tom": null
     },
     {
       "hour": "12:00",
-      "b_today": {
-        "value": 60,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 56,
+        "value": 46,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 46,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "13:00",
-      "b_today": {
-        "value": 58,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 65,
+        "value": 52,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 52,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "14:00",
-      "b_today": {
-        "value": 55,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 72,
+        "value": 58,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 58,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "15:00",
-      "b_today": {
-        "value": 52,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 75,
+        "value": 60,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 60,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "16:00",
-      "b_today": {
-        "value": 49,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 71,
+        "value": 55,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 55,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "17:00",
-      "b_today": {
-        "value": 46,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 65,
+        "value": 49,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 49,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "18:00",
-      "b_today": {
-        "value": 42,
-        "mark": null
-      },
+      "b_today": null,
       "g_today": {
-        "value": 57,
+        "value": 40,
         "mark": null
       },
       "b_tom": null,
-      "g_tom": {
-        "value": 40,
-        "mark": null
-      }
+      "g_tom": null
     },
     {
       "hour": "19:00",
-      "b_today": {
-        "value": 40,
-        "mark": null
-      },
-      "g_today": {
-        "value": 50,
-        "mark": null
-      },
+      "b_today": null,
+      "g_today": null,
       "b_tom": null,
       "g_tom": null
     },
     {
       "hour": "20:00",
-      "b_today": {
-        "value": 39,
-        "mark": null
-      },
-      "g_today": {
-        "value": 43,
-        "mark": null
-      },
+      "b_today": null,
+      "g_today": null,
       "b_tom": null,
       "g_tom": null
     },
     {
       "hour": "21:00",
-      "b_today": {
-        "value": 38,
-        "mark": null
-      },
-      "g_today": {
-        "value": 37,
-        "mark": null
-      },
+      "b_today": null,
+      "g_today": null,
       "b_tom": null,
       "g_tom": null
     },
     {
       "hour": "22:00",
-      "b_today": {
-        "value": 38,
-        "mark": null
-      },
-      "g_today": {
-        "value": 34,
-        "mark": null
-      },
+      "b_today": null,
+      "g_today": null,
       "b_tom": null,
       "g_tom": null
     },
     {
       "hour": "23:00",
-      "b_today": {
-        "value": 38,
-        "mark": null
-      },
-      "g_today": {
-        "value": 31,
-        "mark": null
-      },
+      "b_today": null,
+      "g_today": null,
       "b_tom": null,
       "g_tom": null
     }
@@ -807,23 +469,15 @@
     "b_today": {
       "index": 0,
       "hour": "00:00",
-      "value": 31
+      "value": 38
     },
     "g_today": {
       "index": 0,
       "hour": "00:00",
-      "value": 18
-    },
-    "b_tom": {
-      "index": 0,
-      "hour": "00:00",
-      "value": 38
-    },
-    "g_tom": {
-      "index": 0,
-      "hour": "00:00",
       "value": 30
-    }
+    },
+    "b_tom": null,
+    "g_tom": null
   },
   "price_basis": {
     "moms_pct": 25.0,
